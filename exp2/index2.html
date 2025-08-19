@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS</title>
+</head>
+<body>
+    <style>
+        body{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+        header{
+            background-position: center;
+            color:black;
+            text-align: center;
+            padding: 50px 20px;
+        }
+        header h1{
+            font-size: 2rem;
+            margin: 0;
+        }
+        section{
+            background-color: white;
+            padding: 20px;
+            max-width: 600px;
+            margin: 20px auto;
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: o 4px 6px rgba(0,0 ,0,0.1);
+        }
+        .btn{
+            background-color: teal;
+            color: black;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+        .btn :hover{
+            background-color: darkcyan;
+        }
+    </style>
+    <link rel="stylesheet" href="style.css">
+    <header>
+        <h1>Welcome to my website</h1>
+        <img src="sunset.jpg" alt="sunset" style="background: no-repeat ;">
+        <p>Learning HTML and CSS in Easy way</p>
+    </header>
+    <section>
+        <h2 style="color: crimson;">Inline CSS Example</h2>
+        <div class="highlight-box">This box uses External CSS</div>
+        <button class="btn">Get start</button>
+    </section>
+</body>
+</html>
